@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark, .dark *));
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+:root {
+  /* Premium Light Mode */
+  --background: #faf9f6; /* Very soft cream white */
+  --foreground: #222222; /* Soft black */
+  --card: #ffffff;
+  --card-foreground: #222222;
+  --primary: #c2956f; /* Elegant bronze/rose-gold */
+  --primary-foreground: #ffffff;
+  --muted: #f3f0ea;
+  --muted-foreground: #666666;
+  --border: #e8e4df;
+}
+
+.dark {
+  /* True Premium Dark Mode to match PDF */
+  --background: #111111; /* Very dark grey, not pure black */
+  --foreground: #f5f5f5; /* Off-white for readability */
+  --card: #181818; 
+  --card-foreground: #f5f5f5;
+  --primary: #d4a373; /* Warmer bronze/gold for dark aesthetics */
+  --primary-foreground: #111111;
+  --muted: #1f1f1f;
+  --muted-foreground: #9ca3af; /* Soft grey text */
+  --border: #2a2a2a; /* Subtle borders */
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif), serif;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+}
