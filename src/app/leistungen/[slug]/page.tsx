@@ -119,8 +119,8 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
                  </div>
                </div>
 
-               <div className="hidden lg:flex justify-end relative">
-                  <div className="w-full max-w-md aspect-[4/3] rounded-[2rem] border border-border/50 bg-card shadow-2xl relative overflow-hidden flex items-center justify-center">
+               <div className="flex justify-center lg:justify-end relative mt-10 lg:mt-0 order-first lg:order-none mb-8 lg:mb-0">
+                  <div className="w-full max-w-[16rem] sm:max-w-sm lg:max-w-md aspect-[4/3] rounded-[2rem] border border-border/50 bg-card shadow-2xl relative overflow-hidden">
                      <div className="absolute inset-0 bg-[url('/images/2.png')] bg-cover bg-center" />
                   </div>
                </div>

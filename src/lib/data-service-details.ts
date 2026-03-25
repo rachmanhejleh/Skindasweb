@@ -1864,4 +1864,1417 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
     }
   }
 
+,
+  {
+    "slug": "manikuere",
+    "heroTitle": "Maniküre – Gepflegte Hände mit professioneller Präzision",
+    "heroDescription": "Individuelle Nagelpflege für natürlich schöne Hände – sauber, schonend und typgerecht.",
+    "mainSection": {
+      "title": "Mehr als nur Nägel feilen",
+      "paragraphs": [
+        "Eine professionelle Maniküre dient nicht nur der optischen Verschönerung der Nägel, sondern auch der Pflege von Nagelhaut, Hautstruktur und Nagelgesundheit. Durch präzise Techniken und hochwertige Pflegeprodukte entstehen saubere, gepflegte Hände mit einem natürlichen Finish.",
+        "Bei SKINDAS steht die Gesundheit der Nägel im Vordergrund – jede Behandlung wird individuell angepasst."
+      ]
+    },
+    "suitableFor": {
+      "title": "Für gepflegte Hände in jeder Lebenslage",
+      "items": [
+        "Für Frauen mit hohen Ansprüchen an gepflegte Hände",
+        "Bei trockener oder beanspruchter Haut",
+        "Für Beruf & Alltag",
+        "Vor besonderen Anlässen",
+        "Als regelmäßige Pflege zur Nagelstärkung"
+      ],
+      "footerText": "Auch für empfindliche Nägel geeignet."
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Analyse & Vorbereitung",
+          "desc": "Beurteilung von Nägeln, Nagelhaut und Hautzustand."
+        },
+        {
+          "title": "Schritt 2 – Formgebung",
+          "desc": "Kürzen und Feilen der Nägel in eine harmonische Form."
+        },
+        {
+          "title": "Schritt 3 – Nagelhautpflege",
+          "desc": "Sanfte Entfernung überschüssiger Nagelhaut."
+        },
+        {
+          "title": "Schritt 4 – Pflege & Finish",
+          "desc": "Pflegende Öle und auf Wunsch natürlicher Glanz oder Lack."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Hygiene, Präzision & hochwertige Produkte",
+      "items": [
+        "Gesunde Nägel statt kurzfristiger Effekte",
+        "Schonende Techniken",
+        "Natürliche Optik",
+        "Höchste hygienische Standards in der Aufbereitung der Instrumente"
+      ]
+    },
+    "additionalSection": {
+      "title": "Maniküre flexibel genießen",
+      "paragraphs": [
+        "Unsere Maniküre bieten wir sowohl im Studio als auch im Rahmen unseres mobilen Beauty-Services an – ideal für Kundinnen, die Komfort und Flexibilität schätzen."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie mobil verfügbar. Standort auswählen & Termin anfragen."
+    },
+    "faq": [
+      {
+        "q": "Wie oft sollte eine Maniküre durchgeführt werden?",
+        "a": "Empfohlen wird ein Abstand von etwa 2–4 Wochen."
+      },
+      {
+        "q": "Ist die Maniküre auch ohne Lack möglich?",
+        "a": "Ja, selbstverständlich. Der Fokus liegt auf Pflege und Natürlichkeit."
+      },
+      {
+        "q": "Ist die Behandlung für empfindliche Nägel geeignet?",
+        "a": "Ja, alle Schritte werden individuell angepasst."
+      },
+      {
+        "q": "Wie lange dauert eine Maniküre?",
+        "a": "Je nach Aufwand ca. 30–45 Minuten."
+      }
+    ],
+    "cta": {
+      "title": "Gepflegte Hände beginnen mit professioneller Pflege",
+      "description": "Lassen Sie Ihre Hände professionell pflegen – individuell, sauber und stilvoll."
+    }
+  },
+  {
+    "slug": "pedikuere",
+    "heroTitle": "Pediküre – Gepflegte Füße durch professionelle Fußpflege",
+    "heroDescription": "Sanfte, hygienische Fußpflege für ein angenehmes Hautgefühl und ein gepflegtes Erscheinungsbild.",
+    "mainSection": {
+      "title": "Pflege, die über Kosmetik hinausgeht",
+      "paragraphs": [
+        "Eine professionelle Pediküre dient der gründlichen Pflege der Füße, Nägel und Haut. Neben der optischen Verschönerung liegt der Fokus auf Hygiene, Hautkomfort und dem allgemeinen Wohlbefinden.",
+        "Bei SKINDAS erfolgt jede Pediküre schonend, präzise und individuell abgestimmt."
+      ]
+    },
+    "suitableFor": {
+      "title": "Für gesunde, gepflegte Füße in jedem Alltag",
+      "items": [
+        "Bei trockener, verhornter Haut",
+        "Für gepflegte Fußnägel",
+        "Zur regelmäßigen Fußpflege",
+        "Bei hoher Belastung der Füße",
+        "Als Wellness- & Entspannungsbehandlung"
+      ],
+      "footerText": "Auch für empfindliche Füße geeignet."
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Fußanalyse & Vorbereitung",
+          "desc": "Beurteilung von Nägeln, Hautzustand und Pflegebedarf."
+        },
+        {
+          "title": "Schritt 2 – Nagelpflege & Formgebung",
+          "desc": "Kürzen und Feilen der Fußnägel."
+        },
+        {
+          "title": "Schritt 3 – Hautpflege",
+          "desc": "Sanfte Entfernung von Hornhaut und Pflege trockener Stellen."
+        },
+        {
+          "title": "Schritt 4 – Pflege & Abschluss",
+          "desc": "Pflegende Cremes, Massage und auf Wunsch Lack oder natürlicher Glanz."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Sicherheit, Sauberkeit & Professionalität",
+      "items": [
+        "Schonende Techniken",
+        "Saubere & sichere Behandlung nach strengen Hygiene-Standards",
+        "Angenehmes Wohlfühlambiente"
+      ]
+    },
+    "additionalSection": {
+      "title": "Flexibilität nach Ihren Bedürfnissen",
+      "paragraphs": [
+        "Unsere Pediküre bieten wir im Studio sowie im Rahmen unseres mobilen Beauty-Services an – ideal für Zuhause oder Pflegeeinrichtungen."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie mobil verfügbar. Standort auswählen & Termin anfragen."
+    },
+    "faq": [
+      {
+        "q": "Wie oft sollte eine Pediküre durchgeführt werden?",
+        "a": "Empfohlen wird ein Abstand von 4–6 Wochen."
+      },
+      {
+        "q": "Ist die Pediküre schmerzfrei?",
+        "a": "Ja, die Behandlung erfolgt sanft und ohne Schmerzen."
+      },
+      {
+        "q": "Ist Pediküre auch ohne Lack möglich?",
+        "a": "Selbstverständlich. Der Fokus liegt auf Pflege und Hygiene."
+      },
+      {
+        "q": "Wie lange dauert eine Pediküre?",
+        "a": "Je nach Umfang ca. 40–60 Minuten."
+      }
+    ],
+    "cta": {
+      "title": "Gepflegte Füße beginnen mit professioneller Fußpflege",
+      "description": "Gönnen Sie Ihren Füßen eine professionelle Pediküre – sauber, schonend und individuell."
+    }
+  },
+  {
+    "slug": "gellack",
+    "heroTitle": "Gellack – Perfekt gepflegte Nägel mit langanhaltendem Glanz",
+    "heroDescription": "Hochwertiger Gel-Lack für natürliche Nägel – widerstandsfähig, elegant und gepflegt.",
+    "mainSection": {
+      "title": "Haltbarkeit trifft Natürlichkeit",
+      "paragraphs": [
+        "Gellack ist eine Kombination aus klassischem Nagellack und Gel-Technologie. Er wird wie ein Lack aufgetragen, härtet unter einer UV- oder LED-Lampe aus und überzeugt durch hohe Haltbarkeit sowie intensiven Glanz – ohne die Nägel zu beschweren.",
+        "Bei SKINDAS setzen wir auf schonende Techniken und hochwertige Produkte, um die natürliche Nagelstruktur zu schützen."
+      ]
+    },
+    "suitableFor": {
+      "title": "Für gepflegte Nägel im Alltag & zu besonderen Anlässen",
+      "items": [
+        "Für Frauen mit wenig Zeit für regelmäßiges Nachlackieren",
+        "Bei Wunsch nach dauerhaft gepflegtem Erscheinungsbild",
+        "Für natürliche Nägel ohne Verlängerung",
+        "Ideal für Alltag, Urlaub & besondere Anlässe",
+        "Auch für empfindliche Nägel geeignet"
+      ]
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Vorbereitung der Nägel",
+          "desc": "Reinigung, Kürzen und sanfte Vorbereitung der Nageloberfläche."
+        },
+        {
+          "title": "Schritt 2 – Pflege & Formgebung",
+          "desc": "Nagelhautpflege und exakte Formung der Nägel."
+        },
+        {
+          "title": "Schritt 3 – Auftrag des Gellacks",
+          "desc": "Mehrschichtiger Auftrag des Gellacks mit Aushärtung unter UV/LED-Licht."
+        },
+        {
+          "title": "Schritt 4 – Versiegelung & Abschluss",
+          "desc": "Versiegelung für langanhaltenden Glanz und Schutz."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Was Sie über Gellack wissen sollten",
+      "items": [
+        "Hält in der Regel 2–3 Wochen, ohne abzusplittern",
+        "Widerstandsfähiger Glanz für natürliche Nägel",
+        "Schutz der natürlichen Nagelstruktur dank schonender Arbeitsweise"
+      ]
+    },
+    "additionalSection": {
+      "title": "Flexibilität für Ihren Alltag",
+      "paragraphs": [
+        "Unsere Gellack-Behandlungen bieten wir sowohl im Studio als auch mobil bei Ihnen zu Hause oder in Pflegeeinrichtungen an."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie mobil verfügbar. Standort auswählen & Termin anfragen."
+    },
+    "faq": [
+      {
+        "q": "Wie lange hält Gellack?",
+        "a": "In der Regel 2–3 Wochen, abhängig von Nagelwachstum und Pflege."
+      },
+      {
+        "q": "Schadet Gellack den Nägeln?",
+        "a": "Bei fachgerechter Anwendung und Entfernung nicht."
+      },
+      {
+        "q": "Kann Gellack entfernt werden?",
+        "a": "Ja, die Entfernung erfolgt professionell und schonend."
+      },
+      {
+        "q": "Ist Gellack auch ohne Farbe möglich?",
+        "a": "Ja, auch transparente Varianten sind möglich."
+      }
+    ],
+    "cta": {
+      "title": "Langanhaltend schöne Nägel – ohne Aufwand",
+      "description": "Genießen Sie gepflegte Nägel mit Gellack – elegant, haltbar und professionell umgesetzt."
+    }
+  },
+  {
+    "slug": "nagelmodellage",
+    "heroTitle": "Nagelmodellage – Perfekte Nägel nach Ihren Wünschen",
+    "heroDescription": "Professionelle Nagelverlängerung und -verstärkung für ein gepflegtes, individuelles Erscheinungsbild.",
+    "mainSection": {
+      "title": "Form, Stabilität & Ästhetik in perfekter Balance",
+      "paragraphs": [
+        "Die Nagelmodellage ist eine professionelle Technik zur Verlängerung oder Verstärkung der natürlichen Nägel. Mithilfe hochwertiger Materialien wie Gel oder Acryl entstehen stabile, formschöne Nägel, die individuell an Ihre Wünsche angepasst werden.",
+        "Bei SKINDAS legen wir besonderen Wert auf Natürlichkeit, Tragekomfort und präzise Verarbeitung."
+      ]
+    },
+    "suitableFor": {
+      "title": "Individuelle Lösungen für unterschiedliche Bedürfnisse",
+      "items": [
+        "Bei brüchigen oder weichen Nägeln",
+        "Für den Wunsch nach längeren oder gleichmäßigen Nägeln",
+        "Als stabile Basis für Design oder Gellack",
+        "Für besondere Anlässe oder den Alltag",
+        "Auch bei unregelmäßiger Nagelform"
+      ]
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Beratung & Vorbereitung",
+          "desc": "Analyse der Nägel, Form- und Längenwahl sowie Vorbereitung der Nageloberfläche."
+        },
+        {
+          "title": "Schritt 2 – Modellage & Aufbau",
+          "desc": "Aufbau der Nägel mit Gel oder Acryl für Stabilität und gewünschte Form."
+        },
+        {
+          "title": "Schritt 3 – Feilarbeit & Design",
+          "desc": "Exakte Formgebung, Glättung und optionales Design."
+        },
+        {
+          "title": "Schritt 4 – Versiegelung & Finish",
+          "desc": "Versiegelung für Haltbarkeit und Glanz."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Langanhaltende Ergebnisse bei richtiger Pflege",
+      "items": [
+        "Eine Nagelmodellage hält in der Regel 3–4 Wochen.",
+        "Regelmäßige Auffülltermine (Refills) sorgen für ein dauerhaft gepflegtes Ergebnis.",
+        "Schutz für die natürliche Nagelstruktur durch fachgerechte Arbeit."
+      ]
+    },
+    "additionalSection": {
+      "title": "Flexibilität nach Ihren Bedürfnissen",
+      "paragraphs": [
+        "Unsere Nagelmodellage bieten wir im Studio sowie im Rahmen unseres mobilen Beauty-Services an – abhängig von Umfang und Wunschleistung."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie mobil verfügbar. Standort auswählen & Termin anfragen."
+    },
+    "faq": [
+      {
+        "q": "Welche Materialien werden verwendet?",
+        "a": "Je nach Wunsch Gel oder Acryl in hochwertiger Qualität."
+      },
+      {
+        "q": "Wirkt die Modellage natürlich?",
+        "a": "Ja, Form und Länge werden individuell abgestimmt."
+      },
+      {
+        "q": "Kann die Modellage entfernt werden?",
+        "a": "Ja, fachgerecht und schonend."
+      },
+      {
+        "q": "Ist eine Auffüllung notwendig?",
+        "a": "Ja, für langfristig schöne Nägel empfehlen wir regelmäßige Auffülltermine (Refills) alle 3-4 Wochen."
+      }
+    ],
+    "cta": {
+      "title": "Zeit für perfekt geformte Nägel",
+      "description": "Entscheiden Sie sich für professionelle Nagelmodellage – präzise, ästhetisch und individuell."
+    }
+  },
+  {
+    "slug": "wimpernlifting",
+    "heroTitle": "Wimpernlifting – Perfekter Schwung ganz ohne Extensions",
+    "heroDescription": "Natürlich geschwungene, optisch längere Wimpern für einen frischen und ausdrucksstarken Blick.",
+    "mainSection": {
+      "title": "Natürlicher Schwung für den eigenen Wimpernkranz",
+      "paragraphs": [
+        "Beim Wimpernlifting werden die natürlichen Wimpern sanft angehoben und in Form gebracht. Das Ergebnis sind sichtbar längere, geschwungene Wimpern – ganz ohne künstliche Extensions oder Mascara.",
+        "Die Behandlung betont den Blick auf natürliche Weise und sorgt für ein dauerhaft gepflegtes Erscheinungsbild."
+      ]
+    },
+    "suitableFor": {
+      "title": "Für alle, die einen natürlichen Look bevorzugen",
+      "items": [
+        "Bei geraden oder nach unten wachsenden Wimpern",
+        "Für einen offenen, wachen Blick",
+        "Als Alternative zu Wimpernverlängerungen",
+        "Für den Alltag oder besondere Anlässe",
+        "Auch für empfindliche Augen geeignet (nach Beratung)"
+      ]
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Beratung & Vorbereitung",
+          "desc": "Reinigung der Wimpern und Auswahl der passenden Form."
+        },
+        {
+          "title": "Schritt 2 – Anheben & Fixieren",
+          "desc": "Die Wimpern werden sanft angehoben und in Schwung gebracht."
+        },
+        {
+          "title": "Schritt 3 – Pflege & Fixierung",
+          "desc": "Pflegende Wirkstoffe sorgen für Stabilität und Haltbarkeit."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Langanhaltender Effekt mit minimalem Aufwand",
+      "items": [
+        "Der Schwung hält in der Regel 6–8 Wochen.",
+        "Optische Verlängerung der eigenen Naturwimpern.",
+        "Pflegeleicht – Mascara nach 24 Stunden wieder problemlos möglich."
+      ]
+    },
+    "additionalSection": {
+      "title": "Flexibilität für Ihre Bedürfnisse",
+      "paragraphs": [
+        "Wimpernlifting bieten wir sowohl im Studio als auch im Rahmen unseres mobilen Beauty-Services an – abhängig von Verfügbarkeit und individueller Situation."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie mobil verfügbar. Standort auswählen & Termin anfragen."
+    },
+    "faq": [
+      {
+        "q": "Ist Wimpernlifting schädlich für die Wimpern?",
+        "a": "Nein, bei fachgerechter Durchführung ist die Behandlung schonend."
+      },
+      {
+        "q": "Kann ich Mascara nach dem Lifting verwenden?",
+        "a": "Ja, nach 24 Stunden ist Make-up problemlos möglich."
+      },
+      {
+        "q": "Ist die Behandlung schmerzfrei?",
+        "a": "Ja, das Wimpernlifting ist angenehm und schmerzfrei."
+      },
+      {
+        "q": "Wie oft kann die Behandlung wiederholt werden?",
+        "a": "Nach ca. 6–8 Wochen, abhängig vom Wimpernwachstum."
+      }
+    ],
+    "cta": {
+      "title": "Natürlich schöne Wimpern – ganz ohne Aufwand",
+      "description": "Lassen Sie Ihre natürlichen Wimpern perfekt in Szene setzen – sanft, effektiv und professionell."
+    }
+  },
+  {
+    "slug": "lash-extensions",
+    "heroTitle": "Lash Extensions – Ausdrucksstarke Wimpern für einen perfekten Blick",
+    "heroDescription": "Individuelle Wimpernverlängerung für mehr Länge, Volumen und Definition – abgestimmt auf Ihren persönlichen Stil.",
+    "mainSection": {
+      "title": "Professionelle Wimpernverlängerung für maximale Wirkung",
+      "paragraphs": [
+        "Lash Extensions sind künstliche Wimpern, die einzeln oder in feinen Fächern auf die natürlichen Wimpern appliziert werden. Ziel ist ein voller, definierter und dauerhaft gepflegter Augenaufschlag – ganz ohne tägliches Schminken.",
+        "Bei SKINDAS legen wir besonderen Wert auf Präzision, hochwertige Materialien und ein natürlich wirkendes Ergebnis."
+      ]
+    },
+    "suitableFor": {
+      "title": "Für alle, die Wert auf gepflegte Augen legen",
+      "items": [
+        "Bei kurzen oder feinen Naturwimpern",
+        "Für dauerhaft perfekte Wimpern ohne Mascara",
+        "Für Alltag, Urlaub oder Events",
+        "Für einen offenen, ausdrucksstarken Blick",
+        "Auch bei empfindlichen Augen (nach Beratung)"
+      ]
+    },
+    "steps": {
+      "title": "Ablauf der Lash-Extensions-Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Beratung & Styling-Auswahl",
+          "desc": "Festlegung von Länge, Schwung und Volumen (Classic, Volumen, Mega Volumen)."
+        },
+        {
+          "title": "Schritt 2 – Applikation",
+          "desc": "Präzises Anbringen der Extensions auf jede einzelne Naturwimper."
+        },
+        {
+          "title": "Schritt 3 – Abschluss & Pflegehinweise",
+          "desc": "Kontrolle des Ergebnisses und individuelle Pflegetipps."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Individuelle Looks – von natürlich bis glamourös",
+      "items": [
+        "Classic Lashes (1:1 Technik): Natürliches Ergebnis",
+        "Volumen Lashes: Mehr Fülle durch feine Wimpernfächer",
+        "Mega Volumen: Intensiver Look für besondere Anlässe",
+        "Langanhaltend: Ca. 3–5 Wochen mit empfohlenen Refills alle 2-3 Wochen."
+      ]
+    },
+    "additionalSection": {
+      "title": "Langanhaltend bei richtiger Pflege",
+      "paragraphs": [
+        "Kein Wasser oder Dampf in den ersten 24 Stunden. Keine ölhaltigen Produkte im Augenbereich. Nicht an den Wimpern reiben oder ziehen. Wir beraten Sie ausführlich zur optimalen Pflege."
+      ]
+    },
+    "availability": {
+      "title": "Im Studio oder mobil verfügbar",
+      "description": "Unsere Lash-Extensions-Behandlungen bieten wir im Studio sowie – je nach Verfügbarkeit – auch mobil an."
+    },
+    "faq": [
+      {
+        "q": "Schädigen Lash Extensions die Naturwimpern?",
+        "a": "Nein, bei fachgerechter Anwendung und Pflege bleiben die Naturwimpern gesund."
+      },
+      {
+        "q": "Fühlt man die Extensions?",
+        "a": "Nein, korrekt angebrachte Lash Extensions sind kaum spürbar."
+      },
+      {
+        "q": "Kann ich mich damit schminken?",
+        "a": "Ja, allerdings wird meist keine Mascara mehr benötigt. Achten Sie auf ölfreie Produkte."
+      },
+      {
+        "q": "Sind Auffülltermine notwendig?",
+        "a": "Ja, für ein dauerhaft schönes Ergebnis werden regelmäßige Refill-Termine empfohlen."
+      }
+    ],
+    "cta": {
+      "title": "Ihr perfekter Augenaufschlag beginnt hier",
+      "description": "Lassen Sie Ihre Augen professionell in Szene setzen – individuell, präzise und stilvoll."
+    }
+  }
+,
+  {
+    "slug": "augenbrauen-formen-faerben",
+    "heroTitle": "Augenbrauen formen & färben – Natürliche Harmonie für Ihr Gesicht",
+    "heroDescription": "Typgerechtes Formen und Färben für ausdrucksstarke, gepflegte Augenbrauen – dezent, präzise und individuell abgestimmt.",
+    "mainSection": {
+      "title": "Präzise Brauenkorrektur für ein stimmiges Gesamtbild",
+      "paragraphs": [
+        "Das Formen und Färben der Augenbrauen ist ein essenzieller Bestandteil eines gepflegten Erscheinungsbildes. Durch präzises Zupfen, Trimmen oder Wachsen sowie eine typgerechte Farbwahl werden die natürlichen Brauen optimal betont und harmonisch an Gesichtszüge und Haarfarbe angepasst.",
+        "Bei SKINDAS legen wir besonderen Wert auf Natürlichkeit, Symmetrie und individuelle Beratung."
+      ]
+    },
+    "suitableFor": {
+      "title": "Für alle, die Wert auf gepflegte Augenbrauen legen",
+      "items": [
+        "Bei ungleichmäßigen oder lückenhaften Brauen",
+        "Bei sehr hellen oder kaum sichtbaren Augenbrauen",
+        "Zur Betonung der Augenpartie",
+        "Für einen natürlichen, ausdrucksstarken Look",
+        "Auch bei empfindlicher Haut (nach Beratung)"
+      ]
+    },
+    "steps": {
+      "title": "Ablauf des Augenbrauenstylings",
+      "items": [
+        {
+          "title": "Schritt 1 – Beratung & Analyse",
+          "desc": "Festlegung von Form, Farbe und Intensität."
+        },
+        {
+          "title": "Schritt 2 – Formen der Brauen",
+          "desc": "Präzise Korrektur für klare Linien und Symmetrie (Zupfen, Trimmen oder Wachs)."
+        },
+        {
+          "title": "Schritt 3 – Färben & Finish",
+          "desc": "Auftragen der sanften, hautverträglichen Farbe, Kontrolle und Pflegeabschluss."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Individuell, schonend & präzise",
+      "items": [
+        "Anpassung an Gesichtsform, Augenabstand und Mimik.",
+        "Sanfte Farben für ein natürliches Ergebnis.",
+        "Das Färbeergebnis hält 2-4 Wochen."
+      ]
+    },
+    "additionalSection": {
+      "title": "Pflegehinweise für langanhaltende Farbe",
+      "paragraphs": [
+        "In den ersten 24 Stunden kein Wasser im Brauenbereich. Keine ölhaltigen Produkte direkt nach der Behandlung. Sanfte Reinigung empfohlen."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie mobil möglich."
+    },
+    "faq": [
+      {
+        "q": "Ist das Färben der Augenbrauen schädlich?",
+        "a": "Nein, wir verwenden hochwertige, hautverträgliche Farben."
+      },
+      {
+        "q": "Wie oft sollte man die Behandlung wiederholen?",
+        "a": "Je nach Wunsch alle 3–4 Wochen."
+      },
+      {
+        "q": "Wirkt das Ergebnis natürlich?",
+        "a": "Ja, unser Fokus liegt auf einem dezenten, typgerechten Look."
+      },
+      {
+        "q": "Ist die Behandlung schmerzhaft?",
+        "a": "Das Formen ist in der Regel gut verträglich und nur minimal spürbar."
+      }
+    ],
+    "cta": {
+      "title": "Perfekt geformte Augenbrauen – ganz ohne Aufwand",
+      "description": "Geben Sie Ihrem Gesicht mehr Ausdruck mit professionell geformten und gefärbten Augenbrauen."
+    }
+  },
+  {
+    "slug": "head-spa",
+    "heroTitle": "Head Spa – Tiefenentspannung für Kopfhaut, Nacken & Geist",
+    "heroDescription": "Ganzheitliche Head-Spa-Behandlung zur Förderung von Entspannung, Durchblutung und Wohlbefinden – ruhig, achtsam und professionell.",
+    "mainSection": {
+      "title": "Entspannung beginnt am Kopf",
+      "paragraphs": [
+        "Ein Head Spa ist eine ganzheitliche Wellnessbehandlung, die gezielt auf Kopfhaut, Nacken und Schultern ausgerichtet ist. Durch sanfte Massagegriffe, beruhigende Abläufe und ausgewählte Pflegeprodukte wird die Durchblutung gefördert und tiefe Entspannung ermöglicht.",
+        "Bei SKINDAS steht das Head Spa nicht für schnelle Anwendungen, sondern für bewusste Regeneration – körperlich wie mental."
+      ]
+    },
+    "suitableFor": {
+      "title": "Ideal bei Stress, Verspannung & mentaler Erschöpfung",
+      "items": [
+        "Bei Stress & innerer Unruhe",
+        "Bei Nacken- & Schulterverspannungen",
+        "Bei Kopfdruck oder Spannungskopfschmerzen",
+        "Zur Förderung der Kopfhautdurchblutung",
+        "Als bewusste Auszeit vom Alltag"
+      ],
+      "footerText": "Die Behandlung ist sanft und für empfindliche Personen geeignet."
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Kurze Abstimmung",
+          "desc": "Individuelle Einschätzung Ihrer Bedürfnisse und eventueller Empfindlichkeiten."
+        },
+        {
+          "title": "Schritt 2 – Entspannende Vorbereitung",
+          "desc": "Ruhige Lagerung, warme Kompressen und Einstimmung auf die Behandlung."
+        },
+        {
+          "title": "Schritt 3 – Head Spa Anwendung",
+          "desc": "Sanfte Massage von Kopfhaut, Nacken und Schultern mit gezielten Grifftechniken."
+        },
+        {
+          "title": "Schritt 4 – Ruhephase",
+          "desc": "Zeit zur Nachentspannung, damit Körper und Geist vollständig zur Ruhe kommen."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Achtsamkeit statt Routine",
+      "items": [
+        "Jede Behandlung wird individuell durchgeführt.",
+        "Achtsame Berührung & hochwertige Pflegeprodukte",
+        "Nachhaltiger Entspannungseffekt",
+        "Ruhiger Behandlungsablauf ohne Zeitdruck"
+      ]
+    },
+    "additionalSection": {
+      "title": "Abschalten in einer ruhigen Atmosphäre",
+      "paragraphs": [
+        "Druck, Tempo und Ablauf werden bewusst angepasst, um maximale Entspannung zu ermöglichen. Wir arbeiten ohne Zeitdruck und legen großen Wert auf Atmosphäre und Ruhe."
+      ]
+    },
+    "availability": {
+      "title": "Im Studio & ausgewählt mobil",
+      "description": "In unserem Studio sowie – abhängig von Standort und Rahmenbedingungen – auch als mobilen Wellness-Service."
+    },
+    "faq": [
+      {
+        "q": "Wie lange dauert ein Head Spa?",
+        "a": "Die Dauer variiert je nach individueller Ausführung und Entspannungsphase."
+      },
+      {
+        "q": "Ist das Head Spa auch für empfindliche Kopfhaut geeignet?",
+        "a": "Ja, die Behandlung wird sanft und individuell angepasst."
+      },
+      {
+        "q": "Kann ich ein Head Spa regelmäßig buchen?",
+        "a": "Regelmäßige Anwendungen werden häufig zur Stressreduktion empfohlen."
+      },
+      {
+        "q": "Ist das Head Spa eine medizinische Behandlung?",
+        "a": "Nein, es handelt sich um eine Wellness- & Entspannungsbehandlung."
+      }
+    ],
+    "cta": {
+      "title": "Zeit für bewusste Entspannung",
+      "description": "Erleben Sie tiefe Ruhe und Regeneration mit einem professionellen Head Spa bei SKINDAS."
+    }
+  },
+  {
+    "slug": "relax-massage",
+    "heroTitle": "Relax Massage – Entspannung, die Körper & Geist verbindet",
+    "heroDescription": "Sanfte, rhythmische Massagetechniken zur Förderung von Entspannung, Durchblutung und innerer Ruhe.",
+    "mainSection": {
+      "title": "Sanfte Berührung für nachhaltige Entspannung",
+      "paragraphs": [
+        "Die Relax Massage ist eine wohltuende Ganzkörper- oder Teilmassage, die auf Entspannung und Stressabbau ausgerichtet ist. Durch ruhige, gleichmäßige Bewegungen wird das Nervensystem beruhigt und der Körper in einen Zustand tiefer Entspannung versetzt.",
+        "Bei SKINDAS steht die Relax Massage nicht für kräftige Techniken, sondern für achtsame Berührung und bewusstes Loslassen."
+      ]
+    },
+    "suitableFor": {
+      "title": "Ideal bei Stress, Verspannung & mentaler Belastung",
+      "items": [
+        "Bei beruflichem oder emotionalem Stress",
+        "Bei innerer Unruhe & Erschöpfung",
+        "Bei leichten Muskelverspannungen",
+        "Zur Förderung von Entspannung & Wohlbefinden",
+        "Als regelmäßige Auszeit vom Alltag"
+      ],
+      "footerText": "Die Massage wird individuell in Intensität und Ablauf angepasst."
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Kurzes Vorgespräch",
+          "desc": "Abstimmung Ihrer Wünsche, Körperzonen und Druckintensität."
+        },
+        {
+          "title": "Schritt 2 – Vorbereitung & Ruhe",
+          "desc": "Angenehme Lagerung in ruhiger Atmosphäre zur mentalen Einstimmung."
+        },
+        {
+          "title": "Schritt 3 – Massageanwendung",
+          "desc": "Sanfte, fließende Bewegungen mit Fokus auf Entspannung und Gleichmäßigkeit."
+        },
+        {
+          "title": "Schritt 4 – Nachruhe",
+          "desc": "Zeit zum Nachspüren, um die Wirkung der Massage zu vertiefen."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Achtsamkeit, Ruhe & Qualität",
+      "items": [
+        "Entspannung des Nervensystems",
+        "Harmonischer Behandlungsablauf",
+        "Individuelle Anpassung",
+        "Nachhaltiges Wohlbefinden"
+      ]
+    },
+    "additionalSection": {
+      "title": "Ohne Zeitdruck",
+      "paragraphs": [
+        "Unsere Relax Massagen werden bewusst ohne Zeitdruck durchgeführt. Wir legen Wert auf eine ruhige Atmosphäre, hochwertige Massageöle und eine respektvolle, professionelle Ausführung."
+      ]
+    },
+    "availability": {
+      "title": "Im Studio & ausgewählt mobil",
+      "description": "In unserem Studio sowie – je nach Rahmenbedingungen – auch mobil."
+    },
+    "faq": [
+      {
+        "q": "Wie lange dauert eine Relax Massage?",
+        "a": "Die Dauer richtet sich nach individueller Buchung und gewünschtem Umfang."
+      },
+      {
+        "q": "Ist die Massage auch für empfindliche Personen geeignet?",
+        "a": "Ja, Druck und Technik werden individuell angepasst."
+      },
+      {
+        "q": "Hilft die Relax Massage bei Verspannungen?",
+        "a": "Sie wirkt entspannend bei leichten Verspannungen, ersetzt jedoch keine medizinische Therapie."
+      },
+      {
+        "q": "Kann ich die Massage regelmäßig buchen?",
+        "a": "Regelmäßige Anwendungen werden häufig zur Stressreduktion genutzt."
+      }
+    ],
+    "cta": {
+      "title": "Gönnen Sie sich bewusste Entspannung",
+      "description": "Lassen Sie Stress los und bringen Sie Körper & Geist in Balance mit einer professionellen Relax Massage bei SKINDAS."
+    }
+  },
+  {
+    "slug": "aroma-massage",
+    "heroTitle": "Aroma Massage – Entspannung für Körper, Sinne & Geist",
+    "heroDescription": "Sanfte Massagetechniken kombiniert mit ausgewählten ätherischen Ölen für ganzheitliches Wohlbefinden.",
+    "mainSection": {
+      "title": "Ganzheitliche Entspannung durch Duft & Berührung",
+      "paragraphs": [
+        "Die Aroma Massage verbindet sanfte Massagetechniken mit der Wirkung natürlicher ätherischer Öle. Über Haut und Atemwege entfalten die Düfte ihre entspannende oder ausgleichende Wirkung und unterstützen Körper und Geist dabei, zur Ruhe zu kommen.",
+        "Bei SKINDAS wählen wir die Öle individuell nach Stimmung, Bedürfnissen und gewünschter Wirkung aus."
+      ]
+    },
+    "suitableFor": {
+      "title": "Ideal bei Stress, Erschöpfung & innerer Unruhe",
+      "items": [
+        "Bei mentalem und körperlichem Stress",
+        "Bei Erschöpfung oder Schlafproblemen",
+        "Zur Förderung von Entspannung & Ausgleich",
+        "Bei leichten Verspannungen",
+        "Als bewusste Auszeit vom Alltag"
+      ],
+      "footerText": "Die Behandlung wird sanft und individuell angepasst."
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Kurzes Vorgespräch",
+          "desc": "Auswahl der ätherischen Öle und Abstimmung Ihrer Wünsche."
+        },
+        {
+          "title": "Schritt 2 – Vorbereitung & Einstimmung",
+          "desc": "Ruhige Atmosphäre zur bewussten Entspannung der Sinne."
+        },
+        {
+          "title": "Schritt 3 – Aroma Massage",
+          "desc": "Sanfte, fließende Bewegungen in Kombination mit warmen, duftenden Ölen."
+        },
+        {
+          "title": "Schritt 4 – Nachruhe",
+          "desc": "Zeit zum Nachspüren und bewussten Abschalten."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Qualität, Achtsamkeit & natürliche Inhaltsstoffe",
+      "items": [
+        "Hochwertige, naturreine ätherische Öle",
+        "Sanfte Techniken",
+        "Individuelle Auswahl nach Stimmung",
+        "Ruhige Atmosphäre ohne Zeitdruck"
+      ]
+    },
+    "additionalSection": {
+      "title": "Wirkung über alle Sinne",
+      "paragraphs": [
+        "Eine Aroma Massage spricht durch die warmen Öle und feinen Düfte alle Sinne an. Sie ist ideal, um nach einem fordernden Tag neue Kraft und Erdung zu finden."
+      ]
+    },
+    "availability": {
+      "title": "Studio & ausgewählter mobiler Wellness-Service",
+      "description": "In unserem Studio sowie – nach individueller Absprache – auch im Rahmen unseres mobilen Wellness-Services."
+    },
+    "faq": [
+      {
+        "q": "Sind die ätherischen Öle für empfindliche Haut geeignet?",
+        "a": "Die Öle werden individuell ausgewählt und bei Bedarf verdünnt."
+      },
+      {
+        "q": "Kann ich bestimmte Düfte wählen?",
+        "a": "Ja, die Auswahl erfolgt im persönlichen Vorgespräch."
+      },
+      {
+        "q": "Ist die Massage stark oder sanft?",
+        "a": "Die Aroma Massage ist bewusst sanft und entspannend."
+      }
+    ],
+    "cta": {
+      "title": "Entspannung für alle Sinne erleben",
+      "description": "Gönnen Sie sich eine Auszeit und erleben Sie die wohltuende Wirkung einer professionellen Aroma Massage bei SKINDAS."
+    }
+  },
+  {
+    "slug": "schroepftherapie",
+    "heroTitle": "Schröpftherapie – Tradition trifft moderne Wellness",
+    "heroDescription": "Aktivierende Behandlung zur Förderung von Entspannung, Durchblutung und körperlichem Wohlbefinden.",
+    "mainSection": {
+      "title": "Traditionelle Methode für ganzheitliches Wohlbefinden",
+      "paragraphs": [
+        "Die Schröpftherapie ist eine traditionelle Anwendung, bei der spezielle Schröpfgläser auf ausgewählten Körperarealen platziert werden. Durch den entstehenden Unterdruck wird die Haut sanft angehoben und die Durchblutung angeregt.",
+        "Bei SKINDAS setzen wir die Schröpftherapie ausschließlich im Wellness- und Entspannungsbereich ein – sanft, kontrolliert und individuell angepasst."
+      ]
+    },
+    "suitableFor": {
+      "title": "Aktivierende Entspannung für Körper & Muskulatur",
+      "items": [
+        "Bei muskulären Verspannungen",
+        "Zur Förderung der Durchblutung",
+        "Bei Stress und körperlicher Erschöpfung",
+        "Als ergänzende Wellness-Anwendung",
+        "Für Kundinnen, die tiefergehende Entspannung suchen"
+      ],
+      "footerText": "Die Behandlung erfolgt ausschließlich kosmetisch & nicht medizinisch."
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Persönliches Vorgespräch",
+          "desc": "Abstimmung der Intensität und Erklärung des Ablaufs."
+        },
+        {
+          "title": "Schritt 2 – Vorbereitung",
+          "desc": "Auftragen eines Pflegeöls zur schonenden Anwendung."
+        },
+        {
+          "title": "Schritt 3 – Schröpfanwendung",
+          "desc": "Sanftes Setzen oder Bewegen der Schröpfgläser entlang ausgewählter Areale."
+        },
+        {
+          "title": "Schritt 4 – Nachruhe & Pflege",
+          "desc": "Kurze Entspannungsphase zur Unterstützung des Wohlbefindens."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Achtsamkeit, Sicherheit & Erfahrung",
+      "items": [
+        "Kontrollierte Anwendung",
+        "Hygienische Standards",
+        "Individuelle Anpassung an Ihr Empfinden",
+        "Ruhige Atmosphäre"
+      ]
+    },
+    "additionalSection": {
+      "title": "Wohlbefinden durch Entlastung",
+      "paragraphs": [
+        "Intensität und Dauer werden individuell angepasst – stets im Rahmen einer sanften Wellness-Anwendung. Nur von geschultem Fachpersonal durchgeführt."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie nach individueller Absprache im Rahmen unseres mobilen Wellness-Angebots."
+    },
+    "faq": [
+      {
+        "q": "Ist die Schröpftherapie schmerzhaft?",
+        "a": "Die Anwendung ist spürbar, jedoch nicht schmerzhaft. Die Intensität wird angepasst."
+      },
+      {
+        "q": "Können Hautrötungen auftreten?",
+        "a": "Leichte Rötungen (Schröpfzeichen) können auftreten und klingen in der Regel schnell ab."
+      },
+      {
+        "q": "Ist die Schröpftherapie medizinisch?",
+        "a": "Nein, bei SKINDAS wird sie ausschließlich als kosmetische Wellness-Anwendung angeboten."
+      }
+    ],
+    "cta": {
+      "title": "Neue Energie durch gezielte Entspannung",
+      "description": "Erleben Sie eine aktivierende Wellness-Behandlung und gönnen Sie Ihrem Körper bewusste Entspannung."
+    }
+  },
+  {
+    "slug": "fussreflexzonenmassage",
+    "heroTitle": "Fußreflexzonenmassage – Ganzheitliche Entspannung von Kopf bis Fuß",
+    "heroDescription": "Aktivierende Behandlung zur Förderung von Entspannung, Durchblutung und körperlichem Wohlbefinden.",
+    "mainSection": {
+      "title": "Traditionelle Technik für tiefgehende Entspannung",
+      "paragraphs": [
+        "Die Fußreflexzonenmassage ist eine bewährte Wellness-Anwendung, bei der bestimmte Zonen an den Füßen gezielt massiert werden. Diese Zonen stehen in Verbindung mit verschiedenen Körperbereichen und tragen zur ganzheitlichen Entspannung bei.",
+        "Bei SKINDAS wird die Fußreflexzonenmassage ausschließlich als kosmetische Wellness-Behandlung angeboten – sanft, achtsam und individuell abgestimmt."
+      ]
+    },
+    "suitableFor": {
+      "title": "Wohltuende Entspannung für Körper & Geist",
+      "items": [
+        "Bei allgemeiner Erschöpfung oder Stress",
+        "Zur Förderung der Entspannung",
+        "Bei schweren oder müden Füßen",
+        "Als Ausgleich im Alltag",
+        "Für Kundinnen, die tiefe Ruhe suchen"
+      ],
+      "footerText": "Die Behandlung ersetzt keine medizinische Therapie."
+    },
+    "steps": {
+      "title": "Ablauf der Behandlung",
+      "items": [
+        {
+          "title": "Schritt 1 – Kurzes Vorgespräch",
+          "desc": "Abstimmung der Massageintensität und persönlicher Bedürfnisse."
+        },
+        {
+          "title": "Schritt 2 – Vorbereitung",
+          "desc": "Reinigung und Lockerung der Füße in entspannter Atmosphäre."
+        },
+        {
+          "title": "Schritt 3 – Massage der Reflexzonen",
+          "desc": "Gezielte Druck- und Streichbewegungen an ausgewählten Zonen."
+        },
+        {
+          "title": "Schritt 4 – Nachruhe & Pflege",
+          "desc": "Kurze Ruhephase zur Vertiefung der Entspannung."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Achtsamkeit, Ruhe & Qualität",
+      "items": [
+        "Ruhige, geschützte Umgebung",
+        "Individuelle Intensität",
+        "Sorgfältige Ausführung",
+        "Hochwertige Pflegeprodukte"
+      ]
+    },
+    "additionalSection": {
+      "title": "Regelmäßige Auszeit",
+      "paragraphs": [
+        "Viele Kundinnen nutzen die Fußreflexzonenmassage regelmäßig als Entspannungsritual und schätzen die tiefgreifende Erholung in einer entspannten Umgebung."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Im Studio sowie auf Anfrage mobil."
+    },
+    "faq": [
+      {
+        "q": "Ist die Massage schmerzhaft?",
+        "a": "Die Intensität wird individuell angepasst und ist in der Regel angenehm."
+      },
+      {
+        "q": "Kann die Behandlung regelmäßig erfolgen?",
+        "a": "Ja, viele Kundinnen nutzen sie regelmäßig als Entspannungsritual."
+      },
+      {
+        "q": "Ist die Behandlung medizinisch?",
+        "a": "Nein, es handelt sich um eine kosmetische Wellness-Anwendung."
+      }
+    ],
+    "cta": {
+      "title": "Entspannung beginnt bei den Füßen",
+      "description": "Gönnen Sie sich eine wohltuende Auszeit und erleben Sie gezielte Entspannung über die Füße."
+    }
+  }
+,
+  {
+    "slug": "zahnbleaching",
+    "heroTitle": "Kosmetisches Zahnbleaching für ein sichtbar helleres Lächeln",
+    "heroDescription": "Schonende Zahnaufhellung im kosmetischen Bereich – professionell, ästhetisch und verantwortungsvoll durchgeführt.",
+    "mainSection": {
+      "title": "Ästhetische Zahnaufhellung ohne medizinischen Eingriff",
+      "paragraphs": [
+        "Kosmetisches Zahnbleaching ist eine ästhetische Anwendung zur optischen Aufhellung der natürlichen Zahnfarbe. Ziel ist ein frisches, gepflegtes Lächeln – ohne medizinische Behandlung oder therapeutische Wirkung.",
+        "Bei SKINDAS erfolgt das Zahnbleaching ausschließlich im kosmetischen Rahmen. Wir behandeln keine Zahn- oder Zahnfleischerkrankungen und ersetzen keinen Zahnarztbesuch."
+      ]
+    },
+    "suitableFor": {
+      "title": "Geeignet für viele – individuell geprüft",
+      "items": [
+        "Bei Verfärbungen durch Kaffee, Tee oder Nikotin",
+        "Vor besonderen Anlässen oder Events",
+        "Für Kundinnen, die ihr Lächeln optisch auffrischen möchten",
+        "Als Ergänzung zu ästhetischen Beauty-Behandlungen",
+        "Für alle, die eine sanfte Zahnaufhellung wünschen"
+      ],
+      "footerText": "Voraussetzung ist eine gesunde Mundsituation ohne akute Beschwerden."
+    },
+    "steps": {
+      "title": "Ablauf der kosmetischen Zahnaufhellung",
+      "items": [
+        {
+          "title": "Schritt 1 – Persönliche Beratung",
+          "desc": "Besprechung Ihrer Wünsche, Aufklärung über Ablauf und mögliche Ergebnisse."
+        },
+        {
+          "title": "Schritt 2 – Vorbereitung",
+          "desc": "Sichtprüfung der Zähne und Vorbereitung der Zahnoberflächen."
+        },
+        {
+          "title": "Schritt 3 – Zahnbleaching",
+          "desc": "Schonende Anwendung der kosmetischen Bleaching-Methode unter professioneller Aufsicht."
+        },
+        {
+          "title": "Schritt 4 – Abschluss & Pflegehinweise",
+          "desc": "Empfehlungen zur Zahnpflege und zum Erhalt des Ergebnisses."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Kosmetisch, schonend & transparent",
+      "items": [
+        "Keine medizinischen Heilversprechen",
+        "Schonende Anwendung mit geprüften Produkten",
+        "Klare & ehrliche Aufklärung",
+        "Individuelle Einschätzung vor jeder Behandlung"
+      ]
+    },
+    "additionalSection": {
+      "title": "Sicherheit und Verantwortung",
+      "paragraphs": [
+        "Wir verwenden ausschließlich zugelassene kosmetische Produkte und arbeiten nach strengen Hygiene- und Sicherheitsstandards. Die Haltbarkeit ist individuell und abhängig von Lebensstil und Zahnpflege."
+      ]
+    },
+    "availability": {
+      "title": "Im Studio & auf Anfrage mobil",
+      "description": "Das kosmetische Zahnbleaching bieten wir primär im Studio an. In speziellen Fällen mobil."
+    },
+    "faq": [
+      {
+        "q": "Ist Zahnbleaching schmerzhaft?",
+        "a": "In der Regel wird die Behandlung als angenehm empfunden."
+      },
+      {
+        "q": "Wie lange hält das Ergebnis?",
+        "a": "Das Ergebnis ist individuell und abhängig von Lebensstil und Zahnpflege."
+      },
+      {
+        "q": "Ist Zahnbleaching medizinisch?",
+        "a": "Nein, es handelt sich um eine rein kosmetische Anwendung."
+      },
+      {
+        "q": "Gibt es Einschränkungen nach der Behandlung?",
+        "a": "Bestimmte stark färbende Nahrungsmittel sollten kurzfristig gemieden werden."
+      }
+    ],
+    "cta": {
+      "title": "Bereit für ein helleres Lächeln?",
+      "description": "Lassen Sie sich persönlich beraten und erfahren Sie, ob kosmetisches Zahnbleaching für Sie geeignet ist."
+    }
+  },
+  {
+    "slug": "mobiler-service-zuhause",
+    "heroTitle": "Mobiler Beauty-Service zu Hause – Komfort & Pflege in Ihrer vertrauten Umgebung",
+    "heroDescription": "Professionelle Beauty- und Pflegebehandlungen direkt bei Ihnen zu Hause – ohne Anfahrt, ohne Stress, mit voller Aufmerksamkeit.",
+    "mainSection": {
+      "title": "Kosmetische Behandlungen dort, wo Sie sich am wohlsten fühlen",
+      "paragraphs": [
+        "Der mobile Beauty-Service zu Hause richtet sich an Kundinnen, die professionelle kosmetische Behandlungen in privater Atmosphäre genießen möchten. Anstatt ein Studio aufzusuchen, kommt SKINDAS direkt zu Ihnen – mit professioneller Ausstattung, hochwertigen Produkten und ausreichend Zeit für Ihre individuellen Bedürfnisse.",
+        "Diese Form der Behandlung bietet maximale Flexibilität, Diskretion und Komfort."
+      ]
+    },
+    "suitableFor": {
+      "title": "Individuelle Pflege für unterschiedliche Lebenssituationen",
+      "items": [
+        "Für Kundinnen mit eingeschränkter Mobilität",
+        "Für Seniorinnen, die Behandlungen zu Hause bevorzugen",
+        "Für vielbeschäftigte Personen mit wenig Zeit",
+        "Für Kundinnen, die Wert auf Privatsphäre legen",
+        "Für regelmäßige Pflege ohne Studio-Besuch"
+      ],
+      "footerText": "Jede Behandlung wird an Ihre persönliche Situation angepasst."
+    },
+    "steps": {
+      "title": "Ablauf Ihres mobilen Beauty-Termins",
+      "items": [
+        {
+          "title": "Schritt 1 – Persönliche Beratung",
+          "desc": "Kurzes Gespräch zu Ihren Wünschen, Bedürfnissen und Haut- bzw. Pflegesituation."
+        },
+        {
+          "title": "Schritt 2 – Vorbereitung vor Ort",
+          "desc": "Professionelle Vorbereitung des Arbeitsplatzes unter hygienischen Bedingungen."
+        },
+        {
+          "title": "Schritt 3 – Durchführung",
+          "desc": "Ruhige, respektvolle und individuell abgestimmte Behandlung in Ihrer privaten Umgebung."
+        },
+        {
+          "title": "Schritt 4 – Nachpflege",
+          "desc": "Entspannte Pflegehinweise und Terminabstimmung vor Ort."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Professionelle Standards auch außerhalb des Studios",
+      "items": [
+        "Sauberkeit & Hygiene durch vorbereitete Ausstattung",
+        "Diskretion & Respekt",
+        "Sanfte Behandlungen in vertrauter Umgebung",
+        "Zuverlässige Terminplanung"
+      ]
+    },
+    "additionalSection": {
+      "title": "Das bringen wir mit",
+      "paragraphs": [
+        "Alle Geräte, Materialien und Produkte werden von uns sorgfältig vorbereitet, desinfiziert und hygienisch transportiert. Alles, was wir von Ihnen benötigen, ist eine saubere, ruhige Umgebung mit Sitz- oder Liegefläche."
+      ]
+    },
+    "availability": {
+      "title": "Regional verfügbar",
+      "description": "Der Service ist je nach Region und Verfügbarkeit buchbar. Einsatzgebiete werden kontinuierlich erweitert."
+    },
+    "faq": [
+      {
+        "q": "Welche Voraussetzungen sind zu Hause nötig?",
+        "a": "Eine ruhige, saubere Umgebung mit Sitz- oder Liegefläche ist ausreichend."
+      },
+      {
+        "q": "Wie lange dauert ein mobiler Termin?",
+        "a": "Die Dauer richtet sich nach der gebuchten Behandlung plus etwas Rüstzeit."
+      },
+      {
+        "q": "Sind mobile Behandlungen genauso professionell wie im Studio?",
+        "a": "Ja, alle Anwendungen erfolgen mit professioneller Ausstattung und Fachkenntnis."
+      },
+      {
+        "q": "Kann ich regelmäßige Termine buchen?",
+        "a": "Ja, wiederkehrende Pflegeintervalle sind problemlos möglich."
+      }
+    ],
+    "cta": {
+      "title": "Möchten Sie professionelle Beauty-Pflege bequem zu Hause genießen?",
+      "description": "Lassen Sie sich persönlich beraten und vereinbaren Sie Ihren mobilen Beauty-Termin bei Ihnen zu Hause."
+    }
+  },
+  {
+    "slug": "pflegeheime",
+    "heroTitle": "Mobiler Beauty-Service im Pflegeheim – Würde, Pflege & Wohlbefinden",
+    "heroDescription": "Sanfte kosmetische Behandlungen direkt im Pflegeheim – für mehr Wohlbefinden, Selbstwertgefühl und persönliche Zuwendung.",
+    "mainSection": {
+      "title": "Kosmetische Pflege angepasst an besondere Bedürfnisse",
+      "paragraphs": [
+        "Der mobile Beauty-Service im Pflegeheim richtet sich an Bewohnerinnen, die kosmetische Pflege in vertrauter Umgebung erhalten möchten. SKINDAS kommt direkt in die Einrichtung und bietet schonende, respektvolle Behandlungen, die auf die individuellen Bedürfnisse älterer oder pflegebedürftiger Menschen abgestimmt sind.",
+        "Dabei steht nicht nur das äußere Erscheinungsbild im Vordergrund, sondern auch das emotionale Wohlbefinden und die Würde des Einzelnen."
+      ]
+    },
+    "suitableFor": {
+      "title": "Pflege & Aufmerksamkeit für Bewohnerinnen im Pflegeheim",
+      "items": [
+        "Bewohnerinnen in stationären Pflegeeinrichtungen",
+        "Seniorinnen mit eingeschränkter Mobilität",
+        "Personen mit erhöhtem Bedürfnis nach Ruhe & Sicherheit",
+        "Bewohnerinnen, die Wert auf ein gepflegtes Erscheinungsbild legen",
+        "Einrichtungen, die ihr Betreuungsangebot erweitern möchten"
+      ],
+      "footerText": "Jede Behandlung erfolgt achtsam und ohne Zeitdruck."
+    },
+    "steps": {
+      "title": "Strukturierter & respektvoller Ablauf",
+      "items": [
+        {
+          "title": "Schritt 1 – Abstimmung",
+          "desc": "Planung, Terminierung und Klärung organisatorischer Abläufe mit der Einrichtung oder Angehörigen."
+        },
+        {
+          "title": "Schritt 2 – Individuelle Beratung",
+          "desc": "Kurzes, einfühlsames Gespräch mit der Bewohnerin vor Ort."
+        },
+        {
+          "title": "Schritt 3 – Durchführung",
+          "desc": "Ruhige, sanfte Behandlung mit besonderer Rücksicht auf körperliche Einschränkungen."
+        },
+        {
+          "title": "Schritt 4 – Dokumentation",
+          "desc": "Optional Empfehlungen für Pflegeintervalle oder Folgetermine zur Abstimmung mit dem Pflegepersonal."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Höchste Standards auch im Pflegeumfeld",
+      "items": [
+        "Respekt & Würde",
+        "Geduld & Einfühlungsvermögen",
+        "Klare Kommunikation mit Pflegepersonal und Angehörigen",
+        "Hygienisch einwandfreier Transport aller Arbeitsmaterialien"
+      ]
+    },
+    "additionalSection": {
+      "title": "Mehrwert für Bewohnerinnen & Einrichtungen",
+      "paragraphs": [
+        "Pflegeeinrichtungen profitieren von einem erweiterten Serviceangebot, das das Wohlbefinden der Bewohnerinnen stärkt und Angehörige entlastet. Regelmäßige Besuchsintervalle sind ebenso möglich wie individuelle Einzeltermine."
+      ]
+    },
+    "availability": {
+      "title": "Regional verfügbar",
+      "description": "Gerne prüfen wir individuell die Möglichkeiten in den gewünschten Einrichtungen in der Region Krefeld & Umgebung."
+    },
+    "faq": [
+      {
+        "q": "Wer organisiert die Termine?",
+        "a": "Die Terminplanung erfolgt in Absprache mit der Pflegeeinrichtung oder den Angehörigen."
+      },
+      {
+        "q": "Sind die Behandlungen für gesundheitlich eingeschränkte Personen geeignet?",
+        "a": "Ja, alle Anwendungen werden individuell angepasst und nur kosmetisch durchgeführt."
+      },
+      {
+        "q": "Wie lange dauert eine Behandlung?",
+        "a": "Die Dauer richtet sich nach Art und Umfang der Pflege und der tagesform."
+      },
+      {
+        "q": "Sind regelmäßige Einsätze möglich?",
+        "a": "Ja, regelmäßige Pflegeintervalle sind ausdrücklich erwünscht."
+      }
+    ],
+    "cta": {
+      "title": "Möchten Sie kosmetische Pflege direkt im Pflegeheim anbieten?",
+      "description": "Kontaktieren Sie uns für eine persönliche Abstimmung und erfahren Sie, wie der Service umgesetzt werden kann."
+    }
+  },
+  {
+    "slug": "begleitservice",
+    "heroTitle": "Begleitservice mit Abholung & Rückfahrt – Entspannung beginnt vor dem Termin",
+    "heroDescription": "Wir holen Sie ab, begleiten Sie zu Ihrer Behandlung und bringen Sie sicher wieder nach Hause – diskret, komfortabel und zuverlässig.",
+    "mainSection": {
+      "title": "Mehr als ein Transport – ein Service für Ihr Wohlbefinden",
+      "paragraphs": [
+        "Der Begleitservice von SKINDAS wurde für Kundinnen entwickelt, die ihre Behandlung ohne organisatorischen Stress genießen möchten. Von der Abholung bis zur sicheren Rückfahrt übernehmen wir die komplette Begleitung – abgestimmt auf Ihre individuellen Bedürfnisse.",
+        "Dieser Service eignet sich besonders für Kundinnen, die Wert auf Komfort, Sicherheit und persönliche Betreuung legen."
+      ]
+    },
+    "suitableFor": {
+      "title": "Unterstützung & Komfort für verschiedene Lebenssituationen",
+      "items": [
+        "Kundinnen ohne eigenes Transportmittel",
+        "Seniorinnen oder Personen mit eingeschränkter Mobilität",
+        "Kundinnen nach intensiven oder entspannenden Behandlungen",
+        "Menschen, die eine entspannte An- & Abreise bevorzugen",
+        "Termine außerhalb der üblichen Stoßzeiten"
+      ],
+      "footerText": "Der Service ist individuell planbar und diskret."
+    },
+    "steps": {
+      "title": "Einfach, organisiert & stressfrei",
+      "items": [
+        {
+          "title": "Schritt 1 – Terminvereinbarung",
+          "desc": "Behandlung und Begleitservice werden gemeinsam vorab geplant."
+        },
+        {
+          "title": "Schritt 2 – Abholung",
+          "desc": "Wir holen Sie pünktlich an der vereinbarten Adresse ab."
+        },
+        {
+          "title": "Schritt 3 – Begleitung",
+          "desc": "Auf Wunsch begleiten wir Sie persönlich bis in den Behandlungsbereich."
+        },
+        {
+          "title": "Schritt 4 – Rückfahrt",
+          "desc": "Nach dem Termin bringen wir Sie sicher, entspannt und wohlbehalten zurück."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Vertrauen steht an erster Stelle",
+      "items": [
+        "Zuverlässige Zeitplanung",
+        "Freundliche, geschulte Begleitung",
+        "Diskrete Abwicklung",
+        "Individuelle Abstimmung auf Ihre Bedürfnisse"
+      ]
+    },
+    "additionalSection": {
+      "title": "Sicher & komfortabel ankommen",
+      "paragraphs": [
+        "Beim Begleitservice legen wir besonderen Wert auf Diskretion, Pünktlichkeit und respektvollen Umgang. Unsere Abläufe sind klar strukturiert, damit Sie sich jederzeit sicher und gut betreut fühlen."
+      ]
+    },
+    "availability": {
+      "title": "Regional auf Anfrage",
+      "description": "Verfügbar in Verbindung mit einer gebuchten Leistung, abhängig von Standort und Entfernung."
+    },
+    "faq": [
+      {
+        "q": "Ist der Begleitservice verpflichtend?",
+        "a": "Nein, der Service ist optional und kann individuell hinzugebucht werden."
+      },
+      {
+        "q": "Kann der Begleitservice auch ohne Behandlung gebucht werden?",
+        "a": "Nein, er ist ausschließlich in Verbindung mit einer SKINDAS-Behandlung verfügbar."
+      },
+      {
+        "q": "Darf eine Begleitperson mitfahren?",
+        "a": "Nach vorheriger Absprache ist dies organisatorisch meist möglich."
+      },
+      {
+        "q": "Ist der Service auch für Pflegeeinrichtungen nutzbar?",
+        "a": "Ja, insbesondere in Kombination mit unserem Service für Seniorinnen."
+      }
+    ],
+    "cta": {
+      "title": "Möchten Sie Ihren Termin ganz entspannt erleben?",
+      "description": "Lassen Sie uns die Organisation übernehmen – von der Abholung bis zur Rückfahrt."
+    }
+  },
+  {
+    "slug": "regelmaessige-pflegebesuche",
+    "heroTitle": "Regelmäßige Pflegebesuche – Kontinuität für Haut, Wohlbefinden & Vertrauen",
+    "heroDescription": "Professionelle Pflege in festen Abständen – bei Ihnen zuhause, im Pflegeheim oder an einem vereinbarten Ort.",
+    "mainSection": {
+      "title": "Langfristige Betreuung statt Einzeltermine",
+      "paragraphs": [
+        "Regelmäßige Pflegebesuche bei SKINDAS bedeuten eine kontinuierliche Betreuung Ihrer Haut und Ihres Wohlbefindens. Anstatt einzelne Termine spontan zu buchen, profitieren Sie von einem festen Pflegekonzept mit abgestimmten Intervallen – individuell geplant und professionell umgesetzt.",
+        "Dieser Service richtet sich an Kundinnen, die Wert auf Stabilität, persönliche Betreuung und nachhaltige Ergebnisse legen."
+      ]
+    },
+    "suitableFor": {
+      "title": "Ideal für langfristige Pflegebedürfnisse",
+      "items": [
+        "Kundinnen mit regelmäßigem kosmetischen Pflegebedarf",
+        "Personen mit eingeschränkter Mobilität",
+        "Seniorinnen oder Bewohnerinnen von Pflegeeinrichtungen",
+        "Kundinnen, die feste Strukturen und vertraute Gesichter schätzen"
+      ],
+      "footerText": "Kontinuierliche Pflege fördert langfristig Wohlbefinden und Vertrauen."
+    },
+    "steps": {
+      "title": "Ablauf der regelmäßigen Besuche",
+      "items": [
+        {
+          "title": "Schritt 1 – Pflegeplan",
+          "desc": "Zusammenstellung eines festen Pflegeplans im Abstand von 2, 4 oder 6 Wochen."
+        },
+        {
+          "title": "Schritt 2 – Feste Termine",
+          "desc": "Verlässliche, im Vorfeld abgestimmte Termine ohne erneuten Organisationsaufwand."
+        },
+        {
+          "title": "Schritt 3 – Durchführung",
+          "desc": "Professionelle, ruhige Umsetzung der abgestimmten Behandlungen vor Ort."
+        },
+        {
+          "title": "Schritt 4 – Anpassung",
+          "desc": "Wir passen die Pflegeprodukte bei jedem Besuch flexibel der aktuellen Hautsituation an."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Vertrauen durch Konstanz",
+      "items": [
+        "Fester Rhythmus ohne administrativen Aufwand",
+        "Kontinuität & Vertrauen",
+        "Nachhaltige Verbesserung des Haut- & Wohlgefühls",
+        "Persönliche, vertraute Betreuung"
+      ]
+    },
+    "additionalSection": {
+      "title": "Planbarkeit für Sie & Ihre Angehörigen",
+      "paragraphs": [
+        "Gerade für Angehörige oder Betreuer ist die Buchung regelmäßiger Pflegebesuche eine Erleichterung. Wir kümmern uns verlässlich um die kosmetische Grundversorgung – ob frische Maniküre, Haarpflege oder sanfte Gesichtsbehandlung."
+      ]
+    },
+    "availability": {
+      "title": "Verfügbarkeit",
+      "description": "Auf Anfrage in der Region. Intervall und Umfang werden individuell vereinbart."
+    },
+    "faq": [
+      {
+        "q": "Wie oft finden die Pflegebesuche statt?",
+        "a": "Abstände werden individuell festgelegt, z. B. alle 2, 4 oder 6 Wochen."
+      },
+      {
+        "q": "Kann das Pflegeprogramm gewechselt werden?",
+        "a": "Ja, Leistungen können je nach Termin flexibel angepasst werden."
+      },
+      {
+        "q": "Werden die Termine flexibel geplant?",
+        "a": "Wir arbeiten meist mit festen Kalenderintervallen, um größtmögliche Planungssicherheit zu bieten."
+      },
+      {
+        "q": "Kann man den Service auch monatlich abrechnen?",
+        "a": "Ja, nach individueller Absprache bieten wir entsprechende Modelle an."
+      }
+    ],
+    "cta": {
+      "title": "Interesse an regelmäßiger, verlässlicher Pflege?",
+      "description": "Kontaktieren Sie uns für ein unverbindliches Konzept zu regelmäßigen Pflegebesuchen."
+    }
+  }
 ];

@@ -43,6 +43,7 @@ const standorteMenu = [
 export function Header() {
   const [activeDropdown, setActiveDropdown] = React.useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
+  const [expandedCategory, setExpandedCategory] = React.useState<string | null>(null);
   const { user, role, loading } = useAuth();
 
   // Close menus on mouse leave
@@ -88,9 +89,9 @@ export function Header() {
             className="relative h-20 flex items-center"
             onMouseEnter={() => setActiveDropdown("leistungen")}
           >
-            <button className="flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors">
+            <Link href="/leistungen" className="flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors">
               Leistungen <ChevronDown className="w-4 h-4" />
-            </button>
+            </Link>
             <AnimatePresence>
               {activeDropdown === "leistungen" && (
                 <motion.div
@@ -106,14 +107,14 @@ export function Header() {
                       <ul className="flex flex-col gap-3">
                         {column.items.slice(0, 5).map((item, i) => (
                           <li key={i}>
-                            <Link href={item.href} className="text-sm text-muted-foreground hover:text-primary transition-colors leading-tight block">
+                            <Link href={item.href} onClick={() => setActiveDropdown(null)} className="text-sm text-muted-foreground hover:text-primary transition-colors leading-tight block">
                               {item.name}
                             </Link>
                           </li>
                         ))}
                         {column.items.length > 5 && (
                           <li>
-                            <Link href="/leistungen" className="text-sm text-primary font-medium hover:underline flex items-center gap-1 mt-1">
+                            <Link href="/leistungen" onClick={() => setActiveDropdown(null)} className="text-sm text-primary font-medium hover:underline flex items-center gap-1 mt-1">
                               Alle ansehen <span className="text-xs">→</span>
                             </Link>
                           </li>
@@ -149,7 +150,7 @@ export function Header() {
                       <ul className="flex flex-col gap-3">
                         {column.items.map((item, i) => (
                           <li key={i}>
-                            <Link href={item.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                            <Link href={item.href} onClick={() => setActiveDropdown(null)} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                               {item.name}
                             </Link>
                           </li>
@@ -227,17 +228,37 @@ export function Header() {
             <div className="flex flex-col px-4 py-8 gap-6">
               <Link href="/" className="text-xl font-medium" onClick={() => setMobileMenuOpen(false)}>Startseite</Link>
               <div className="flex flex-col gap-2">
-                <span className="text-xl font-medium text-primary">Leistungen</span>
+                <Link href="/leistungen" className="text-xl font-medium text-primary mb-2" onClick={() => setMobileMenuOpen(false)}>Leistungen Übersicht</Link>
                 {leistungenMenu.map((col, idx) => (
-                  <div key={idx} className="pl-4 pb-2">
-                    <h5 className="font-serif text-muted-foreground pb-2">{col.title}</h5>
-                    <div className="flex flex-col gap-2">
-                      {col.items.map((item, i) => (
-                        <Link key={i} href={item.href} className="text-sm pl-2 block" onClick={() => setMobileMenuOpen(false)}>
-                          - {item.name}
-                        </Link>
-                      ))}
-                    </div>
+                  <div key={idx} className="border-b border-border/50 pb-2 mb-2">
+                    <button 
+                      onClick={() => setExpandedCategory(expandedCategory === col.title ? null : col.title)}
+                      className="w-full flex items-center justify-between font-serif text-lg text-foreground text-left py-1"
+                    >
+                      {col.title}
+                      <ChevronDown className={`w-4 h-4 transition-transform ${expandedCategory === col.title ? 'rotate-180' : ''}`} />
+                    </button>
+                    <AnimatePresence>
+                      {expandedCategory === col.title && (
+                        <motion.div 
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          className="flex flex-col gap-3 overflow-hidden mt-3 mb-2"
+                        >
+                          {col.items.map((item, i) => (
+                            <Link key={i} href={item.href} className="text-sm pl-2 block text-muted-foreground hover:text-primary transition-colors leading-tight" onClick={() => setMobileMenuOpen(false)}>
+                              - {item.name}
+                            </Link>
+                          ))}
+                          {col.items.length > 5 && (
+                            <Link href="/leistungen" className="text-sm text-primary font-medium pl-2 block mt-1" onClick={() => setMobileMenuOpen(false)}>
+                              Alle ansehen <span className="text-xs">→</span>
+                            </Link>
+                          )}
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
                   </div>
                 ))}
               </div>

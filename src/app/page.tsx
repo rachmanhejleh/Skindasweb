@@ -7,10 +7,10 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
-      <section className="relative min-h-[85vh] flex flex-col items-center justify-center pt-24 pb-12 overflow-hidden bg-background">
+      <section className="relative min-h-[85vh] flex flex-col items-center justify-center pt-24 pb-12 overflow-visible bg-background z-40">
 
         {/* The overall wrapper - centered and not glued to Nav */}
-        <div className="container mx-auto px-4 w-full max-w-[1400px] flex justify-center items-center">
+        <div className="container mx-auto px-4 w-full flex justify-center items-center">
 
           {/* --- DARK MODE LAYOUT --- */}
           <div className="hidden dark:flex w-full flex-col lg:flex-row items-stretch gap-8 xl:gap-12">
@@ -47,12 +47,12 @@ export default function Home() {
             </div>
 
             {/* Right side - Strict equal height, Image absolute */}
-            <div className="w-full lg:w-2/5 flex justify-center items-center relative min-h-[300px] lg:min-h-0">
+            <div className="w-full lg:w-2/5 flex justify-center items-center relative min-h-[200px] lg:min-h-0">
               {/* Thin elegant border wrapper replacing the double boxes */}
-              <div className="absolute inset-0 lg:inset-y-0 lg:-left-6 lg:right-0 border border-border/80 rounded-[3rem] z-10" />
+              <div className="absolute inset-0 lg:inset-y-0 lg:-left-6 lg:right-0 border border-border/80 rounded-[3rem] z-10 bg-background/20 backdrop-blur-sm" />
 
-              {/* Image scaling bound to container without stretching its height */}
-              <img src="/images/10.png" alt="Dark Mode Hero 3D Fluid" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[85%] lg:w-[110%] max-w-[400px] object-contain hover:scale-105 transition-transform duration-700 drop-shadow-2xl z-20" />
+              {/* Image scaling bound to container without stretching its height, perfectly centered, protruding slightly vertically */}
+              <img src="/images/10.png" alt="Dark Mode Hero 3D Fluid" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[55%] sm:w-[50%] lg:w-[110%] max-w-[140px] sm:max-w-[180px] lg:max-w-[450px] object-contain transition-transform duration-700 drop-shadow-2xl z-50 pointer-events-none" />
             </div>
           </div>
 
@@ -95,8 +95,8 @@ export default function Home() {
       </section>
 
       {/* Für wen ist SKINDAS die richtige Wahl? */}
-      <section className="py-24 bg-card border-y border-border">
-        <div className="container mx-auto px-4">
+      <section className="py-24 bg-card/80 backdrop-blur-lg border-y border-border relative z-30">
+        <div className="container mx-auto px-4 relative z-10">
           <h2 className="text-3xl font-serif mb-4">Für wen ist SKINDAS die richtige Wahl?</h2>
           <p className="text-muted-foreground mb-12 max-w-2xl">
             Unsere Behandlungen richten sich an Frauen mit unterschiedlichen Bedürfnissen – individuell, respektvoll und professionell.

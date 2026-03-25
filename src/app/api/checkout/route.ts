@@ -1,7 +1,9 @@
 import Stripe from 'stripe';
 import { NextResponse } from 'next/server';
 
-const stripe = new Stripe(process.env.STRIPE_SECRET_KEY as string, {
+const stripeSecretKey = process.env.STRIPE_SECRET_KEY || 'dummy_key_for_build';
+
+const stripe = new Stripe(stripeSecretKey, {
   apiVersion: '2026-02-25.clover' as any,
 });
 
